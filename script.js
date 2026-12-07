@@ -129,6 +129,8 @@ const guests = [
     "lerato mohale",
     "mr ramalepe",
     "mrs ramalepe",
+    "trinity marutha",
+    "samantha mashele",
     "jane manoko"
 ];
 
